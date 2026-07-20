@@ -1,0 +1,2 @@
+# E-commerce-Product-Recommendation-System-using-Customer-Behavior-Analysis
+Online shopping websites like Amazon, Flipkart, and Meesho have many products, making it hard for customers to choose. This project builds a product recommendation system using customer activities like views, cart additions, and purchases. It uses the Kaggle E-commerce Behavior Dataset (Oct–Dec 2019) to recommend relevant products.
